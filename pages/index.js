@@ -1,5 +1,6 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
+import { useFonts } from "expo-font";
 
 export default function App() {
   return (
@@ -17,5 +18,6 @@ const styles = StyleSheet.create({
   },
   text: {
     fontSize: 16,
+
   },
 });
